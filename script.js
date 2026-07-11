@@ -25,5 +25,3 @@ document.addEventListener('keydown', e => {
     closing();
   }
 });
-console.log('hi theri');
-console.log('it is logged from the second branch');
